@@ -1,4 +1,4 @@
-# Set up
+Follow the steps below to setup the development environment.
 
 ## React Native
 Install React Native client first. We recommend install it globally by using:
