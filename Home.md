@@ -2,5 +2,5 @@
 
 This wiki contains the information about the TeamB(Boost) repository. Specifically, it outlines the architecture of our repository as well as a guide for developing and contributing.
 
-## Architecture
+## [[Architecture|Architecture]]
 This section show the architectural design of our app and explains each of its components.
