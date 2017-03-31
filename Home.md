@@ -1,4 +1,6 @@
-# Welcome to the NUvention-teamB.github.io wiki!
+# Welcome to the TeamB(Boost) wiki!
 
-This wiki contains the information about the TeamB(Boost) repository. Specifically, it outlines the architecture of our repository as well as a guide for developing and contributing:
+This wiki contains the information about the TeamB(Boost) repository. Specifically, it outlines the architecture of our repository as well as a guide for developing and contributing.
 
+## Architecture
+This section show the architectural design of our app and explains each of its components.
