@@ -10,3 +10,6 @@ This section show the architectural design of our app and explains each of its c
 
 ## [[Development|Development]]
 This section outlines the steps necessary to setup a development environment for this repo.
+
+## [[Style Guide|Style Guide]]
+This section outlines the the style system used.
